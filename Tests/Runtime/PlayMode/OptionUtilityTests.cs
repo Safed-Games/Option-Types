@@ -1,3 +1,4 @@
+#if UNITY_2022_1_OR_NEWER
 using NUnit.Framework;
 using UnityEngine;
 using static SafedGames.Options.OptionUtilities;
@@ -333,3 +334,4 @@ namespace SafedGames.Options.Tests.Runtime.PlayMode
         }
     }
 }
+#endif

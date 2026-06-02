@@ -58,7 +58,9 @@ namespace SafedGames.Options
         internal static Option<T> AutoOption(T original) =>
             original switch
             {
+#if UNITY_2022_1_OR_NEWER
                 UnityEngine.Object unityOriginal => unityOriginal ? Some<T>.Of(original) : None<T>.Object,
+#endif
                 ICollection collection => collection.Count != 0 ? Some<T>.Of(original) : None<T>.Object,
                 not null => Some<T>.Of(original),
                 _ => None<T>.Object

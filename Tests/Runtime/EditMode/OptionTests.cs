@@ -1,3 +1,4 @@
+#if UNITY_2022_1_OR_NEWER
 using NUnit.Framework;
 
 namespace SafedGames.Options.Tests.Runtime
@@ -138,3 +139,4 @@ namespace SafedGames.Options.Tests.Runtime
         }
     }
 }
+#endif

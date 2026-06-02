@@ -3,11 +3,10 @@ using System.Collections.Generic;
 using System.Diagnostics.Contracts;
 using System.Globalization;
 using System.Net;
-using UnityEngine;
 
 namespace SafedGames.Options
 {
-    public static class OptionUtilities
+    public static partial class OptionUtilities
     {
         [Pure]
         public static Option<int> ParseInt(string value) =>
@@ -156,43 +155,5 @@ namespace SafedGames.Options
 
         public static Option<T> Preview<T>(this Queue<T> queue) =>
             queue.TryPeek(out var result) ? Some<T>.Of(result) : None<T>.Object;
-
-        public static Option<GameObject> FindGameObject(string name) =>
-            Option<GameObject>.AutoOption(GameObject.Find(name));
-
-        public static Option<GameObject> FindGameObjectWithTag(string tag)
-        {
-            try
-            {
-                return Option<GameObject>.AutoOption(GameObject.FindGameObjectWithTag(tag));
-            }
-            catch (UnityException e)
-            {
-                Debug.LogError(e.Message);
-                return None<GameObject>.Object;
-            }
-        }
-
-        public static Option<GameObject[]> FindGameObjectsWithTag(string tag)
-        {
-            try
-            {
-                return Option<GameObject[]>.AutoOption(GameObject.FindGameObjectsWithTag(tag));
-            }
-            catch (Exception e)
-            {
-                Debug.LogError(e.Message);
-                return None<GameObject[]>.Object;
-            }
-        }
-
-        public static Option<Camera> FindMainCamera() =>
-            Option<Camera>.AutoOption(Camera.main);
-
-        public static Option<T> FindComponent<T>(this GameObject target) where T : Component =>
-            target.TryGetComponent<T>(out var found) ? Some<T>.Of(found) : None<T>.Object;
-
-        public static Option<T> FindComponent<T>(this Component target) where T : Component =>
-            target.gameObject.FindComponent<T>();
     }
 }

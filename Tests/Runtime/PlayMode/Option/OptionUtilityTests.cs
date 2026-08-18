@@ -1,9 +1,9 @@
 #if UNITY_2022_1_OR_NEWER
 using NUnit.Framework;
 using UnityEngine;
-using static SafedGames.Options.OptionUtilities;
+using static SafedGames.UnionTypes.Options.OptionUtilities;
 
-namespace SafedGames.Options.Tests.Runtime.PlayMode
+namespace SafedGames.UnionTypes.Options.Tests.Runtime.PlayMode
 {
     public sealed class OptionUtilityTests
     {

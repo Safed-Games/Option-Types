@@ -1,7 +1,7 @@
 #if GODOT
 using Godot;
 
-namespace SafedGames.Options
+namespace SafedGames.UnionTypes.Options
 {
     public static partial class OptionUtilities
     {

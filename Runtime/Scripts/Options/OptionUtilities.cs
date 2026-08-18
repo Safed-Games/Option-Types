@@ -4,7 +4,7 @@ using System.Diagnostics.Contracts;
 using System.Globalization;
 using System.Net;
 
-namespace SafedGames.Options
+namespace SafedGames.UnionTypes.Options
 {
     public static partial class OptionUtilities
     {

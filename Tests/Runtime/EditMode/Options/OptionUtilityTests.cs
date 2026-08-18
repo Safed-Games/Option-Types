@@ -4,9 +4,9 @@ using System.Collections.Generic;
 using System.Globalization;
 using System.Net;
 using NUnit.Framework;
-using static SafedGames.Options.OptionUtilities;
+using static SafedGames.UnionTypes.Options.OptionUtilities;
 
-namespace SafedGames.Options.Tests.Runtime.EditMode
+namespace SafedGames.UnionTypes.Options.Tests.Runtime.EditMode
 {
     public class OptionUtilityTests
     {

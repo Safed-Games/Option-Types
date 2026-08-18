@@ -1,8 +1,8 @@
 {
-  "name": "dev.safed-games.option-type",
-  "version": "2.0.1",
-  "displayName": "Option Type",
-  "description": "This package adds generic option types for C#.",
+  "name": "dev.safed-games.union-type",
+  "version": "3.0.0",
+  "displayName": "Union Types",
+  "description": "This package adds Union types, such as generic option types, and quantity types for C#.",
   "unity": "2022.3",
   "author": {
     "name": "Safed Games"

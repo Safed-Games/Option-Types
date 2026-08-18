@@ -1,0 +1,16 @@
+{
+    "name": "SafedGames.UnionTypes.Options",
+    "rootNamespace": "SafedGames.UnionTypes.Options",
+    "references": [
+        "GUID:34d67a165b7fd5b8e8db43caaee1f81e"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

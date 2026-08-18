@@ -2,7 +2,7 @@ using System;
 using System.Collections;
 using System.Diagnostics.Contracts;
 
-namespace SafedGames.Options
+namespace SafedGames.UnionTypes.Options
 {
     public abstract class Option<T>
     {

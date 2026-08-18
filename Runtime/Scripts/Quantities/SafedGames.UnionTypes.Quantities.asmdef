@@ -1,7 +1,9 @@
 {
-    "name": "SafedGames.Options",
-    "rootNamespace": "SafedGames.Options",
-    "references": [],
+    "name": "SafedGames.UnionTypes.Quantities",
+    "rootNamespace": "SafedGames.UnionTypes.Quantities",
+    "references": [
+        "GUID:335dec025638f790b85f0332cd7bfbf1"
+    ],
     "includePlatforms": [],
     "excludePlatforms": [],
     "allowUnsafeCode": false,
